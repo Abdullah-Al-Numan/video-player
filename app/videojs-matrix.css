@@ -1,0 +1,549 @@
+/* Modern Video Player Theme - Red-Pink Color Palette */
+.vjs-modern-theme.video-js {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  color: #FFFFFF;
+  font-size: 14px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Player background with dark theme */
+.vjs-modern-theme.video-js {
+  /* background: #1A1A1C; */
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0;
+}
+
+/* Make the video element rounded */
+.vjs-modern-theme .vjs-tech {
+  border-radius: 12px;
+}
+
+/* Round the poster image too */
+.vjs-modern-theme .vjs-poster {
+  border-radius: 12px;
+}
+
+/* Big play button - Modern circular design with red-pink theme */
+.vjs-modern-theme .vjs-big-play-button {
+  border: none;
+  background: transparent;
+  font-size: 100px;
+  opacity: 0.9;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: auto !important;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.vjs-modern-theme .vjs-big-play-button:hover {
+  background: transparent;
+  transform: scale(1.1);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 1;
+}
+
+/* When video has started playing - allow normal hide/show behavior */
+.vjs-modern-theme.vjs-has-started .vjs-big-play-button {
+  background: transparent;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 0.7;
+  pointer-events: auto !important;
+}
+
+.vjs-modern-theme.vjs-has-started .vjs-big-play-button:hover {
+  background: transparent;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 1;
+}
+
+/* Show big play button when paused */
+.vjs-modern-theme.vjs-paused .vjs-big-play-button {
+  display: block !important;
+  opacity: 0.9;
+  pointer-events: auto !important;
+  visibility: visible !important;
+}
+
+/* Hide button when it has vjs-hidden class */
+.vjs-modern-theme .vjs-big-play-button.vjs-hidden {
+  display: none !important;
+}
+
+
+/* Control bar - Modern glassmorphism design with dark theme */
+.vjs-modern-theme .vjs-control-bar {
+  background: rgba(26, 26, 28, 0.95);
+  backdrop-filter: blur(20px);
+  height: 4em;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* Progress bar - Red-Pink theme */
+.vjs-modern-theme .vjs-progress-control {
+  width: 100% !important;
+  height: 0.5em;
+  position: absolute;
+  top: 0;
+  transform: translateY(-50%);
+  right: 0 !important;
+  left: 0 !important;
+  margin: 0 !important;
+  padding: 6px !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vjs-modern-theme .vjs-progress-holder {
+  height: 4px;
+  background: #3A3A3D;
+  border-radius: 2px;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex: 1;
+}
+
+/* Remaining time display on progress bar */
+.vjs-modern-theme .vjs-remaining-time {
+  position: relative;
+  right: auto;
+  top: auto;
+  transform: none;
+  font-size: 11px;
+  font-weight: 500;
+  color: #FFFFFF;
+  opacity: 0.9;
+  background: transparent;
+  border-radius: 3px;
+  pointer-events: none;
+  z-index: 1;
+  order: initial !important;
+  margin: 0 !important;
+  padding: 0 4px !important;
+  height: auto !important;
+  display: block !important;
+  flex-shrink: 0;
+}
+
+.vjs-modern-theme .vjs-load-progress {
+  background: rgba(255, 143, 166, 0.3);
+  border-radius: 2px;
+}
+
+.vjs-modern-theme .vjs-play-progress {
+  background: linear-gradient(90deg, #FF3F6C 0%, #FF6F8E 50%, #FF8FA6 100%);
+  border-radius: 2px;
+}
+
+.vjs-modern-theme .vjs-play-progress:before {
+  color: #FF3F6C;
+  font-size: 1.2em;
+  top: 50%;
+  transform: translateY(-50%);
+  right: -0.5em;
+  text-shadow: 0 0 10px rgba(255, 63, 108, 0.8);
+}
+
+/* Volume slider */
+.vjs-modern-theme .vjs-volume-level {
+  background: linear-gradient(90deg, #FF3F6C 0%, #FF6F8E 100%);
+  border-radius: 2px;
+}
+
+.vjs-modern-theme .vjs-volume-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 3em;
+}
+
+/* Force volume panel to always be in hover state (always show slider) */
+.vjs-modern-theme .vjs-volume-panel.vjs-volume-panel-horizontal {
+  width: auto !important;
+}
+
+.vjs-modern-theme .vjs-volume-panel .vjs-volume-control {
+  opacity: 1 !important;
+  visibility: visible !important;
+  position: relative !important;
+  width: auto !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.vjs-modern-theme .vjs-volume-panel .vjs-volume-control.vjs-volume-horizontal {
+  height: auto !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.vjs-modern-theme .vjs-slider {
+  background-color: #3A3A3D;
+  border-radius: 2px;
+}
+
+/* Buttons hover effect */
+.vjs-modern-theme .vjs-control:hover {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Prevent width transition on volume panel to avoid shaking */
+.vjs-modern-theme .vjs-volume-panel.vjs-control:hover {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  transition: none;
+}
+
+/* Ensure all buttons are properly aligned */
+.vjs-modern-theme .vjs-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3em;
+  height: 3em;
+}
+
+.vjs-modern-theme .vjs-play-control,
+.vjs-modern-theme .vjs-fullscreen-control,
+.vjs-modern-theme .vjs-playback-rate,
+.vjs-modern-theme .vjs-picture-in-picture-control,
+.vjs-modern-theme .vjs-remaining-time {
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Consistent button sizes for left side controls */
+.vjs-modern-theme .vjs-play-control {
+  width: 3em;
+  height: 3em;
+}
+
+.vjs-modern-theme .vjs-volume-panel {
+  width: auto;
+  height: 3em;
+}
+
+/* Consistent button sizes for right side controls */
+.vjs-modern-theme .vjs-fullscreen-control,
+.vjs-modern-theme .vjs-picture-in-picture-control {
+  width: 3em;
+  height: 3em;
+}
+
+/* Move playback rate, picture-in-picture, and fullscreen to the right */
+.vjs-modern-theme .vjs-playback-rate {
+  order: 10;
+  margin-left: auto;
+  padding: 0 8px;
+  font-weight: 500;
+  min-width: 48px;
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.9;
+  height: 3em;
+}
+
+.vjs-modern-theme .vjs-playback-rate .vjs-playback-rate-value {
+  font-size: 14px;
+  line-height: 3em;
+  pointer-events: none;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.vjs-modern-theme .vjs-playback-rate:hover {
+  opacity: 1;
+  text-shadow: none;
+}
+
+/* Playback rate menu styling - YouTube style */
+.vjs-modern-theme .vjs-playback-rate .vjs-menu {
+  border: none !important;
+}
+
+.vjs-modern-theme .vjs-playback-rate .vjs-menu .vjs-menu-content {
+  max-height: none;
+  background: rgba(28, 28, 28, 0.98);
+  backdrop-filter: none;
+  border: none !important;
+  border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.vjs-modern-theme .vjs-playback-rate .vjs-menu li {
+  padding: 8px 16px;
+  transition: background 0.1s ease;
+  font-weight: 400;
+  font-size: 13px;
+  text-align: left;
+  border: none !important;
+  border-top: none !important;
+}
+
+.vjs-modern-theme .vjs-playback-rate .vjs-menu li:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: none !important;
+}
+
+.vjs-modern-theme .vjs-playback-rate .vjs-menu li.vjs-selected {
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #FFFFFF;
+  border: none !important;
+}
+
+.vjs-modern-theme .vjs-picture-in-picture-control {
+  order: 11;
+}
+
+.vjs-modern-theme .vjs-fullscreen-control {
+  order: 12;
+}
+
+/* Ensure left-side controls stay on the left */
+.vjs-modern-theme .vjs-play-control {
+  order: 1;
+}
+
+.vjs-modern-theme .vjs-backward-control {
+  order: 2;
+}
+
+.vjs-modern-theme .vjs-forward-control {
+  order: 3;
+}
+
+.vjs-modern-theme .vjs-volume-panel {
+  order: 4;
+}
+
+/* Center time controls with flex-grow */
+.vjs-modern-theme .vjs-current-time {
+  order: 5;
+  margin-left: auto;
+}
+
+.vjs-modern-theme .vjs-time-divider {
+  order: 6;
+}
+
+.vjs-modern-theme .vjs-duration {
+  order: 7;
+  margin-right: auto;
+}
+
+/* Backward button styling */
+.vjs-modern-theme .vjs-backward-control {
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  width: 3em;
+  height: 3em;
+}
+
+.vjs-modern-theme .vjs-backward-control .vjs-icon-placeholder {
+  font-family: VideoJS;
+  font-weight: normal;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vjs-modern-theme .vjs-backward-control .vjs-icon-placeholder:before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z'/%3E%3Ctext x='12' y='15' text-anchor='middle' font-size='8' fill='white' font-family='Arial, sans-serif' font-weight='bold'%3E10%3C/text%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.vjs-modern-theme .vjs-backward-control:hover .vjs-icon-placeholder:before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z'/%3E%3Ctext x='12' y='15' text-anchor='middle' font-size='8' fill='white' font-family='Arial, sans-serif' font-weight='bold'%3E10%3C/text%3E%3C/svg%3E");
+}
+
+/* Forward button styling */
+.vjs-modern-theme .vjs-forward-control {
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  width: 3em;
+  height: 3em;
+}
+
+.vjs-modern-theme .vjs-forward-control .vjs-icon-placeholder {
+  font-family: VideoJS;
+  font-weight: normal;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vjs-modern-theme .vjs-forward-control .vjs-icon-placeholder:before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 5V1l5 5-5 5V7c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6h2c0 4.42-3.58 8-8 8s-8-3.58-8-8 3.58-8 8-8z'/%3E%3Ctext x='12' y='15' text-anchor='middle' font-size='8' fill='white' font-family='Arial, sans-serif' font-weight='bold'%3E10%3C/text%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.vjs-modern-theme .vjs-forward-control:hover .vjs-icon-placeholder:before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 5V1l5 5-5 5V7c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6h2c0 4.42-3.58 8-8 8s-8-3.58-8-8 3.58-8 8-8z'/%3E%3Ctext x='12' y='15' text-anchor='middle' font-size='8' fill='white' font-family='Arial, sans-serif' font-weight='bold'%3E10%3C/text%3E%3C/svg%3E");
+}
+
+/* Time display */
+.vjs-modern-theme .vjs-time-control {
+  padding-left: 0.5em;
+  padding-right: 0.5em;
+  min-width: 3em;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  height: 3em;
+}
+
+.vjs-modern-theme .vjs-current-time,
+.vjs-modern-theme .vjs-duration {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Ensure current time is always visible */
+.vjs-modern-theme .vjs-current-time {
+  padding-left: 0.3em;
+  padding-right: 0.3em;
+}
+
+/* Time divider */
+.vjs-modern-theme .vjs-time-divider {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.2em;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Settings menu */
+.vjs-modern-theme .vjs-menu-button-popup .vjs-menu {
+  background: rgba(26, 26, 28, 0.95);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 63, 108, 0.3);
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.vjs-modern-theme .vjs-menu li {
+  padding: 0.5em 1em;
+  transition: all 0.2s ease;
+}
+
+.vjs-modern-theme .vjs-menu li:hover,
+.vjs-modern-theme .vjs-menu li.vjs-selected {
+  background: linear-gradient(90deg, rgba(255, 63, 108, 0.3) 0%, rgba(255, 111, 142, 0.3) 100%);
+}
+
+.vjs-modern-theme .vjs-menu-content {
+  background: transparent;
+}
+
+/* Loading spinner */
+.vjs-modern-theme .vjs-loading-spinner {
+  border-color: rgba(255, 63, 108, 0.8);
+}
+
+.vjs-modern-theme .vjs-loading-spinner:before,
+.vjs-modern-theme .vjs-loading-spinner:after {
+  border-color: #FF3F6C transparent transparent transparent;
+}
+
+/* Error display */
+.vjs-modern-theme .vjs-error-display {
+  background: rgba(26, 26, 28, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+.vjs-modern-theme .vjs-error-display:before {
+  color: #FF3F6C;
+  font-size: 3em;
+}
+
+/* Fullscreen adjustments */
+.vjs-modern-theme.vjs-fullscreen .vjs-control-bar {
+  background: linear-gradient(to top, rgba(26, 26, 28, 0.95) 0%, transparent 100%);
+  backdrop-filter: blur(20px);
+}
+
+/* Picture in picture button - Hidden */
+.vjs-modern-theme .vjs-picture-in-picture-control {
+  display: none !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .vjs-modern-theme .vjs-big-play-button {
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    font-size: 32px;
+  }
+  
+  .vjs-modern-theme .vjs-control-bar {
+    height: 3.5em;
+  }
+
+  /* Hide time display on mobile */
+  .vjs-modern-theme .vjs-current-time {
+    display: none !important;
+  }
+
+  .vjs-modern-theme .vjs-time-divider {
+    display: none !important;
+  }
+
+  .vjs-modern-theme .vjs-duration {
+    display: none !important;
+  }
+
+  /* Ensure playback rate and fullscreen are visible on mobile */
+  .vjs-modern-theme .vjs-playback-rate {
+    display: flex !important;
+    order: 10;
+    margin-left: auto;
+  }
+
+  .vjs-modern-theme .vjs-fullscreen-control {
+    display: flex !important;
+    order: 12;
+  }
+
+  /* Hide picture-in-picture on mobile */
+  .vjs-modern-theme .vjs-picture-in-picture-control {
+    display: none !important;
+  }
+}
