@@ -421,23 +421,39 @@
   font-weight: 500;
 }
 
-/* Settings menu */
+/* Settings menu - YouTube style (matching playback rate) */
 .vjs-modern-theme .vjs-menu-button-popup .vjs-menu {
-  background: rgba(26, 26, 28, 0.95);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 63, 108, 0.3);
-  border-radius: 8px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  border: none !important;
+}
+
+.vjs-modern-theme .vjs-menu-button-popup .vjs-menu .vjs-menu-content {
+  max-height: none;
+  background: rgba(28, 28, 28, 0.98);
+  backdrop-filter: none;
+  border: none !important;
+  border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
 }
 
 .vjs-modern-theme .vjs-menu li {
-  padding: 0.5em 1em;
-  transition: all 0.2s ease;
+  padding: 8px 16px;
+  transition: background 0.1s ease;
+  font-weight: 400;
+  font-size: 13px;
+  text-align: left;
+  border: none !important;
+  border-top: none !important;
 }
 
-.vjs-modern-theme .vjs-menu li:hover,
+.vjs-modern-theme .vjs-menu li:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: none !important;
+}
+
 .vjs-modern-theme .vjs-menu li.vjs-selected {
-  background: linear-gradient(90deg, rgba(255, 63, 108, 0.3) 0%, rgba(255, 111, 142, 0.3) 100%);
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #FFFFFF;
+  border: none !important;
 }
 
 .vjs-modern-theme .vjs-menu-content {
