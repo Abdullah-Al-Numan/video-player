@@ -238,7 +238,6 @@
 
 /* Move playback rate, picture-in-picture, and fullscreen to the right */
 .vjs-modern-theme .vjs-playback-rate {
-  order: 10;
   margin-left: auto;
   padding: 0 8px;
   font-weight: 500;
@@ -298,42 +297,15 @@
 }
 
 .vjs-modern-theme .vjs-picture-in-picture-control {
-  order: 11;
-}
-
-.vjs-modern-theme .vjs-fullscreen-control {
-  order: 12;
-}
-
-/* Ensure left-side controls stay on the left */
-.vjs-modern-theme .vjs-play-control {
-  order: 1;
-}
-
-.vjs-modern-theme .vjs-backward-control {
-  order: 2;
-}
-
-.vjs-modern-theme .vjs-forward-control {
-  order: 3;
-}
-
-.vjs-modern-theme .vjs-volume-panel {
-  order: 4;
+  display: none !important;
 }
 
 /* Center time controls with flex-grow */
 .vjs-modern-theme .vjs-current-time {
-  order: 5;
   margin-left: auto;
 }
 
-.vjs-modern-theme .vjs-time-divider {
-  order: 6;
-}
-
 .vjs-modern-theme .vjs-duration {
-  order: 7;
   margin-right: auto;
 }
 
@@ -533,13 +505,11 @@
   /* Ensure playback rate and fullscreen are visible on mobile */
   .vjs-modern-theme .vjs-playback-rate {
     display: flex !important;
-    order: 10;
     margin-left: auto;
   }
 
   .vjs-modern-theme .vjs-fullscreen-control {
     display: flex !important;
-    order: 12;
   }
 
   /* Hide picture-in-picture on mobile */

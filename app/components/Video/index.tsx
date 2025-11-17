@@ -2,6 +2,7 @@
 import React from 'react';
 import videojs from 'video.js';
 import 'video.js/dist/video-js.css';
+import 'videojs-contrib-quality-menu';
 import "../../videojs-matrix.css";
 
 export const VideoJS = (props: any) => {
@@ -81,6 +82,11 @@ export const VideoJS = (props: any) => {
         if (remainingTimeDisplay && progressControl) {
           // Move the remaining time element to the progress control
           progressControl.el().appendChild(remainingTimeDisplay.el());
+        }
+
+        // Initialize quality menu plugin
+        if (typeof (player as any).qualityMenu === 'function') {
+          (player as any).qualityMenu();
         }
         
         if (onReady) {

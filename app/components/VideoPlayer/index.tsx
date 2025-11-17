@@ -18,8 +18,8 @@ const VideoPlayer = () => {
     },
     playbackRates: [0.5, 1, 1.25, 1.5, 2],
     sources: [{
-      src: 'https://bitmovin-a.akamaihd.net/content/MI201109210084_1/mpds/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.mpd',
-      type: 'application/dash+xml'
+      src: 'https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8',
+      type: 'application/x-mpegURL'
     }]
   };
 
